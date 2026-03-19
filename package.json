@@ -10,8 +10,12 @@
   "scripts": {
     "postinstall": "node ./scripts/install.js",
     "prepublishOnly": "node ./scripts/error.js",
-    "dev": "vue3app dev",
-    "build": "vue3app build",
+    "dev:web": "vue3app dev -p web",
+    "dev:mp-weixin": "vue3app dev -p mp-weixin",
+    "dev:mp-alipay": "vue3app dev -p mp-alipay",
+    "build:web": "vue3app build -p web",
+    "build:mp-weixin": "vue3app build -p mp-weixin",
+    "build:mp-alipay": "vue3app build -p mp-alipay",
     "release": "node ./scripts/release.js",
     "docs": "oipage-cli serve -p 20000 --open ./docs/index.html"
   },
@@ -28,7 +32,10 @@
     "平板",
     "PC端",
     "微信公众号",
-    "跨端"
+    "跨端",
+    "微信小程序",
+    "支付宝小程序",
+    "单路由"
   ],
   "author": {
     "name": "Inc.Comic",

@@ -32,7 +32,7 @@ function main() {
         writeJson(join(packagePath, "package.json"), packageInfo)
 
         // 复制文件
-        const items = ["CHANGELOG", "AUTHORS.txt", ".mailmap", "LICENSE", "README.md"]
+        const items = ["CHANGELOG", "LICENSE", "README.md"]
         items.forEach(item => {
             copyFileSync(join(__dirname, "../", item), join(packagePath, item))
         })

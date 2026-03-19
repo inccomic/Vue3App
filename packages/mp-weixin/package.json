@@ -1,0 +1,22 @@
+{
+  "name": "@vue3app/mp-weixin",
+  "version": "0.1.0-alpha.0",
+  "description": "@vue3app/mp-weixin",
+  "main": "./src/index.js",
+  "sideEffects": false,
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/inccomic/Vue3App.git",
+    "directory": "packages/mp-weixin"
+  },
+  "author": {
+    "name": "Inc.Comic",
+    "url": "https://github.com/inccomic"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/inccomic/Vue3App/issues"
+  },
+  "homepage": "https://github.com/inccomic/Vue3App"
+}

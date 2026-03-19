@@ -2,7 +2,7 @@
 
 Object.defineProperty(exports, "__esModule", { value: true })
 
-const VitePlugin = require("@vue3app/web")
+const VitePlugin = require("@vue3app/" + process.env.VUE3APP_PLATFORM)
 
 function Vue3AppPlugin() {
     let plugins = []
