@@ -1,0 +1,27 @@
+{
+  "name": "@vue3app/cli",
+  "version": "0.1.0-alpha.0",
+  "description": "@vue3app/cli",
+  "sideEffects": false,
+  "bin": {
+    "vue3app": "bin/run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/inccomic/Vue3App.git",
+    "directory": "packages/cli"
+  },
+  "author": {
+    "name": "Inc.Comic",
+    "url": "https://github.com/inccomic"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/inccomic/Vue3App/issues"
+  },
+  "homepage": "https://github.com/inccomic/Vue3App",
+  "dependencies": {
+    "oipage": "^1.9.0",
+    "vislite": "^1.9.1"
+  }
+}

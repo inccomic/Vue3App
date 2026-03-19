@@ -1,0 +1,23 @@
+{
+  "name": "@vue3app/plugin",
+  "version": "0.1.0-alpha.0",
+  "description": "@vue3app/plugin",
+  "main": "./src/index.js",
+  "typings": "./types/index.d.ts",
+  "sideEffects": false,
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/inccomic/Vue3App.git",
+    "directory": "packages/plugin"
+  },
+  "author": {
+    "name": "Inc.Comic",
+    "url": "https://github.com/inccomic"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/inccomic/Vue3App/issues"
+  },
+  "homepage": "https://github.com/inccomic/Vue3App"
+}

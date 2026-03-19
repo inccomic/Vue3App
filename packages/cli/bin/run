@@ -1,0 +1,47 @@
+#!/usr/bin/env node
+
+'use strict'
+
+process.title = 'Vue3App'
+
+// 暂时忽略 cjs 警告
+process.env.VITE_CJS_IGNORE_WARNING = true
+
+const { join } = require("path")
+const { performance } = require('perf_hooks')
+const { mergeOption } = require("vislite")
+const createServer = require("./createViteServer.js")
+const build = require("./buildByVite.js")
+const rollupOptionsFactory = require("./rollupOptions.js")
+
+// 开始打包时间
+global.__vite_start_time = performance.now()
+
+
+process.env.VUE3APP_ROOT = process.cwd()
+process.env.NODE_ENV = process.argv[2] === "dev" ? "development" : "production" // 开发还是生产
+
+let option = {
+    root: process.cwd(),
+    mode: process.env.NODE_ENV
+}
+
+// 开发
+if (process.env.NODE_ENV === "development") {
+
+    // 浏览器端，开发的时候，启动vite服务器
+    createServer(option)
+}
+
+// 生产
+else if (process.argv[2] === "build") {
+
+    mergeOption(option, {
+        build: {
+            rollupOptions: rollupOptionsFactory(),
+            outDir: join(option.root, "./dist")
+        }
+    })
+
+    build(option)
+}

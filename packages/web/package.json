@@ -1,0 +1,25 @@
+{
+  "name": "@vue3app/web",
+  "version": "0.1.0-alpha.0",
+  "description": "@vue3app/web",
+  "main": "./src/index.js",
+  "sideEffects": false,
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/inccomic/Vue3App.git",
+    "directory": "packages/web"
+  },
+  "author": {
+    "name": "Inc.Comic",
+    "url": "https://github.com/inccomic"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/inccomic/Vue3App/issues"
+  },
+  "homepage": "https://github.com/inccomic/Vue3App",
+  "dependencies": {
+    "vue-router": "^4.5.1"
+  }
+}
